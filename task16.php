@@ -15,7 +15,7 @@
         $username = $_POST['username'];
         $password = $_POST['password'];
 
-        if ($username === "admin" && $password === "1234@admin") {
+        if ($username === "admin" && $password === "admin") {
             echo "<h3>Welcome Admin</h3>";
         } else {
             echo "<h3 style='color:red'>Invalid credentials</h3>";
